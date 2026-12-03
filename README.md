@@ -32,7 +32,7 @@
 - **teleproto** — MTProto client (fork of GramJS)
 - **Mongoose** — MongoDB ODM
 - **Hono** — ultra-light web framework
-- **Node.js 18+**
+- **Node.js 18+ / bun 1.4+**
 
 ---
 
@@ -40,7 +40,7 @@
 
 ### 1. Prerequisites
 
-- Node.js **≥ 18**
+- Node.js **≥ 18** or bun 1.4+
 - A MongoDB database (local or Atlas)
 - Telegram **`api_id`** and **`api_hash`** — get them at <https://my.telegram.org/apps>
 
@@ -49,7 +49,7 @@
 ```bash
 git clone <your-repo-url>
 cd telegram-selfbot
-npm install
+npm install / bun install
 ```
 
 ### 3. Configure
@@ -83,10 +83,9 @@ PROXY_PORT=12334
 ### 4. Run
 
 ```bash
-npm run build
-npm start
+npm start / bun run start
 # or in development:
-npm run dev
+npm run dev / bun dev
 ```
 
 Open the panel at **<http://localhost:3000>** and log in with `DASH_USER / DASH_PASS`.
