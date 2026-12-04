@@ -1940,14 +1940,6 @@ async function main(): Promise<void> {
     }
   }
 
-  // Keep-alive pinger (harmless on a real host; useful on Render/Fly)
-  setInterval(async () => {
-    try {
-      const d1 = await fetch("https://telegram-selfbot-vwwa.onrender.com/");
-      const d2 = await fetch(`https://telegram-selfbot-vwwa.onrender.com:${PORT}`);
-      log(d1.status, d2.status);
-    } catch {}
-  }, 60_000);
 
   console.log(`🌐 Panel  → http://localhost:${PORT}`);
   console.log(`👤 Admin  : ${USERS[0].username}`);
